@@ -1,0 +1,601 @@
+id,year,month,sr_no,upi_remitter_banks,total_volume_in_mn,approved_percent,bd_percent,td_percent
+9261,2025,Jan,1,State Bank of India,"4,664.49",91.22%,7.93%,0.84%
+9262,2025,Jan,2,HDFC Bank Ltd.,"1,419.33",93.64%,6.28%,0.08%
+9263,2025,Jan,3,Bank of Baroda,"1,159.99",91.22%,8.50%,0.28%
+9264,2025,Jan,4,Union Bank of India,"1,086.26",91.25%,8.07%,0.68%
+9265,2025,Jan,5,Punjab National Bank,976.62,89.56%,10.31%,0.13%
+9266,2025,Jan,6,Kotak Mahindra Bank,889.41,89.73%,10.22%,0.06%
+9267,2025,Jan,7,Canara Bank,835.68,91.83%,7.80%,0.37%
+9268,2025,Jan,8,Axis Bank Ltd.,821.68,93.47%,6.51%,0.02%
+9269,2025,Jan,9,ICICI Bank Ltd.,692.71,94.98%,4.96%,0.06%
+9270,2025,Jan,10,Bank Of India,556.22,92.58%,7.05%,0.37%
+9271,2025,Jan,11,Airtel Payments Bank Limited,553.22,85.84%,13.72%,0.45%
+9272,2025,Jan,12,Indian Bank,539.83,91.90%,8.04%,0.06%
+9273,2025,Jan,13,India Post Payments Bank Ltd.,496.43,83.69%,14.80%,1.51%
+9274,2025,Jan,14,Indian Overseas Bank,264.2,92.14%,7.55%,0.31%
+9283,2025,Jan,15,Federal Bank Ltd.,250.01,91.29%,8.47%,0.24%
+9275,2025,Jan,16,Central Bank of India,246.28,85.69%,13.46%,0.85%
+9276,2025,Jan,17,UCO Bank,231.83,90.85%,8.99%,0.16%
+9277,2025,Jan,18,Bank of Maharashtra,194.89,92.30%,7.61%,0.09%
+9278,2025,Jan,19,Indusind Bank Ltd.,191.69,87.62%,12.19%,0.19%
+9279,2025,Jan,20,IDBI Bank Ltd.,188.22,92.26%,7.49%,0.25%
+9280,2025,Jan,21,Fino Payments Bank Ltd.,185.4,91.80%,8.05%,0.14%
+9281,2025,Jan,22,Yes Bank Ltd.,168.5,84.22%,15.59%,0.19%
+9282,2025,Jan,23,Karnataka Bank,136.62,90.20%,9.67%,0.14%
+9284,2025,Jan,24,IDFC Bank Ltd.,104.47,90.66%,9.31%,0.03%
+9285,2025,Jan,25,Karur Vysya Bank,84.1,92.02%,7.64%,0.34%
+9286,2025,Jan,26,The Jammu & Kashmir Bank Limited,82.35,93.48%,6.31%,0.21%
+9287,2025,Jan,27,Tri O Tech Solutions Private Limited,78.71,100.00%,0.00%,0.00%
+9288,2025,Jan,28,Bandhan Bank limited,78.53,92.71%,5.28%,2.01%
+9289,2025,Jan,29,AU Small Finance Bank,69.84,86.60%,12.25%,1.15%
+9290,2025,Jan,30,The South Indian Bank Limited,67.76,94.10%,5.64%,0.26%
+9291,2025,Jan,31,Punjab and Sind Bank,50.26,90.33%,9.39%,0.28%
+9299,2025,Jan,32,City Union Bank,49.76,91.73%,8.11%,0.16%
+9292,2025,Jan,33,Ujjivan Small Finance Bank Limited,49.3,94.68%,4.95%,0.38%
+9293,2025,Jan,34,Tamilnad Mercantile Bank Limited,47.41,91.51%,8.31%,0.18%
+9294,2025,Jan,35,Kerala Gramin Bank,41.85,91.60%,7.39%,1.01%
+9295,2025,Jan,36,JIO Payments Bank Ltd,38.84,86.01%,12.36%,1.63%
+9296,2025,Jan,37,Baroda U.P. Bank,35.83,90.54%,6.23%,3.23%
+9297,2025,Jan,38,Karnataka Gramin Bank,33.43,86.15%,9.39%,4.46%
+9298,2025,Jan,39,Rajasthan Marudhara Gramin Bank,31.82,81.68%,12.90%,5.43%
+9308,2025,Jan,40,Maharashtra Gramin Bank,31.62,86.20%,12.11%,1.69%
+9300,2025,Jan,41,Equitas Small Finance Bank,31.07,90.38%,9.51%,0.10%
+9301,2025,Jan,42,DBS Bank India Limited,30.85,92.01%,7.92%,0.07%
+9302,2025,Jan,43,ESAF Small Finance Bank Ltd,30.15,95.22%,4.46%,0.31%
+9303,2025,Jan,44,RBL Bank Ltd.,29.51,91.90%,7.73%,0.37%
+9304,2025,Jan,45,NSDL Payments Bank Limited,29.28,74.94%,20.06%,5.00%
+9305,2025,Jan,46,Saraswat Co-operative Bank,28.32,93.24%,6.42%,0.34%
+9306,2025,Jan,47,Standard Chartered Bank,26.87,95.22%,4.22%,0.56%
+9307,2025,Jan,48,Telangana Grameena Bank,26.64,79.06%,15.81%,5.13%
+9309,2025,Jan,49,Andhra Pragathi Grameena Bank,25.58,76.03%,11.90%,12.07%
+9310,2025,Jan,50,Sarva Haryana Gramin Bank,21.26,94.63%,4.63%,0.73%
+9311,2025,Feb,1,State Bank of India,"4,400.89",92.13%,7.53%,0.34%
+9312,2025,Feb,2,HDFC Bank Ltd.,"1,335.84",93.74%,6.20%,0.06%
+9313,2025,Feb,3,Bank of Baroda,"1,107.47",90.78%,9.16%,0.06%
+9316,2025,Feb,4,Union Bank of India,"1,035.24",91.72%,8.05%,0.22%
+9314,2025,Feb,5,Punjab National Bank,925.01,89.74%,10.12%,0.14%
+9317,2025,Feb,6,Kotak Mahindra Bank,838.1,89.58%,10.23%,0.19%
+9315,2025,Feb,7,Canara Bank,799.21,90.86%,8.70%,0.44%
+9318,2025,Feb,8,Axis Bank Ltd.,774.8,93.21%,6.78%,0.02%
+9319,2025,Feb,9,ICICI Bank Ltd.,646.14,94.86%,5.08%,0.06%
+9320,2025,Feb,10,Bank Of India,524.43,92.00%,7.17%,0.83%
+9321,2025,Feb,11,Indian Bank,517.21,91.87%,8.08%,0.05%
+9322,2025,Feb,12,Airtel Payments Bank Limited,494.58,79.75%,17.84%,2.41%
+9323,2025,Feb,13,India Post Payments Bank Ltd.,488.27,84.83%,14.04%,1.13%
+9331,2025,Feb,14,Indian Overseas Bank,257.53,91.88%,7.93%,0.19%
+9324,2025,Feb,15,Central Bank of India,234.96,85.99%,13.49%,0.52%
+9325,2025,Feb,16,Federal Bank Ltd.,234.23,91.54%,8.32%,0.14%
+9326,2025,Feb,17,UCO Bank,222.51,90.40%,9.22%,0.38%
+9327,2025,Feb,18,Bank of Maharashtra,183.07,92.04%,7.47%,0.50%
+9328,2025,Feb,19,Fino Payments Bank Ltd.,182.03,89.88%,9.89%,0.22%
+9329,2025,Feb,20,Indusind Bank Ltd.,180.68,87.51%,12.12%,0.37%
+9330,2025,Feb,21,IDBI Bank Ltd.,177.38,92.32%,7.34%,0.34%
+9340,2025,Feb,22,Yes Bank Ltd.,150.13,86.99%,12.77%,0.23%
+9332,2025,Feb,23,Karnataka Bank,127.01,90.88%,8.65%,0.47%
+9333,2025,Feb,24,IDFC Bank Ltd.,99.48,90.73%,9.24%,0.02%
+9334,2025,Feb,25,Karur Vysya Bank,80.65,91.79%,7.87%,0.34%
+9335,2025,Feb,26,The Jammu & Kashmir Bank Limited,80.46,91.31%,6.33%,2.36%
+9336,2025,Feb,27,Tri O Tech Solutions Private Limited,76.79,100.00%,0.00%,0.00%
+9337,2025,Feb,28,Bandhan Bank limited,74.75,92.93%,5.02%,2.05%
+9338,2025,Feb,29,AU Small Finance Bank,67.04,86.79%,12.78%,0.43%
+9339,2025,Feb,30,The South Indian Bank Limited,63.83,93.57%,5.83%,0.60%
+9341,2025,Feb,31,Punjab and Sind Bank,48.34,89.73%,9.68%,0.59%
+9342,2025,Feb,32,City Union Bank,48.24,91.53%,8.33%,0.13%
+9343,2025,Feb,33,Ujjivan Small Finance Bank Limited,46.36,94.56%,5.35%,0.10%
+9344,2025,Feb,34,Tamilnad Mercantile Bank Limited,45.82,91.37%,8.13%,0.50%
+9345,2025,Feb,35,Kerala Gramin Bank,39.96,92.08%,7.29%,0.63%
+9346,2025,Feb,36,JIO Payments Bank Ltd,39.6,86.44%,12.94%,0.62%
+9347,2025,Feb,37,Baroda U.P. Bank,35.45,92.12%,6.03%,1.84%
+9348,2025,Feb,38,Telangana Grameena Bank,31.21,83.85%,12.35%,3.81%
+9357,2025,Feb,39,Karnataka Gramin Bank,31.05,88.53%,10.15%,1.32%
+9349,2025,Feb,40,NSDL Payments Bank Limited,30.8,68.39%,15.91%,15.71%
+9350,2025,Feb,41,Rajasthan Marudhara Gramin Bank,30.74,80.12%,14.29%,5.59%
+9351,2025,Feb,42,Maharashtra Gramin Bank,30.5,86.01%,11.99%,2.01%
+9352,2025,Feb,43,ESAF Small Finance Bank Ltd,28.79,94.28%,4.15%,1.57%
+9353,2025,Feb,44,DBS Bank India Limited,28.75,92.20%,7.75%,0.05%
+9354,2025,Feb,45,RBL Bank Ltd.,28.55,91.46%,7.75%,0.79%
+9355,2025,Feb,46,Equitas Small Finance Bank,28.49,89.74%,9.72%,0.54%
+9356,2025,Feb,47,Saraswat Co-operative Bank,26.38,93.24%,6.16%,0.61%
+9360,2025,Feb,48,Standard Chartered Bank,25.11,95.66%,4.29%,0.05%
+9358,2025,Feb,49,Andhra Pragathi Grameena Bank,23.7,83.93%,12.53%,3.53%
+9359,2025,Feb,50,Sarva Haryana Gramin Bank,20.73,92.58%,4.52%,2.90%
+5641,2025,Mar,1,State Bank of India,4956.07,92.01%,7.09%,0.90%
+5642,2025,Mar,2,HDFC Bank Ltd.,1513.14,93.98%,6.00%,0.02%
+5643,2025,Mar,3,Bank of Baroda,1270.6,89.47%,10.50%,0.03%
+5645,2025,Mar,4,Union Bank of India,1173.28,91.58%,8.36%,0.06%
+5646,2025,Mar,5,Punjab National Bank,1043.06,90.22%,9.45%,0.33%
+5647,2025,Mar,6,Kotak Mahindra Bank,938.6,89.78%,10.19%,0.02%
+5644,2025,Mar,7,Canara Bank,901.11,91.83%,8.04%,0.13%
+5648,2025,Mar,8,Axis Bank Ltd.,883.53,93.52%,6.45%,0.03%
+5649,2025,Mar,9,ICICI Bank Ltd.,730.29,95.15%,4.72%,0.13%
+5650,2025,Mar,10,Bank Of India,595.31,92.34%,7.08%,0.58%
+5651,2025,Mar,11,Indian Bank,589.5,91.56%,8.21%,0.23%
+5652,2025,Mar,12,India Post Payments Bank Limited,570.54,86.13%,13.54%,0.33%
+5653,2025,Mar,13,Airtel Payments Bank Limited,569.69,84.31%,15.38%,0.31%
+5654,2025,Mar,14,Indian Overseas Bank,292.32,91.93%,7.67%,0.40%
+5663,2025,Mar,15,Central Bank of India,266.98,86.15%,13.55%,0.30%
+5655,2025,Mar,16,Federal Bank Ltd.,256.34,91.49%,8.46%,0.05%
+5656,2025,Mar,17,UCO Bank,254.76,89.86%,10.05%,0.09%
+5657,2025,Mar,18,Fino Payments Bank Ltd.,214.85,87.62%,12.18%,0.21%
+5658,2025,Mar,19,Bank of Maharashtra,208.61,92.52%,7.31%,0.17%
+5659,2025,Mar,20,Indusind Bank Ltd.,203.78,87.95%,12.02%,0.03%
+5660,2025,Mar,21,IDBI Bank Ltd.,200.78,92.76%,7.23%,0.01%
+5661,2025,Mar,22,Yes Bank Ltd.,167.37,88.24%,11.65%,0.11%
+5662,2025,Mar,23,Karnataka Bank,144.19,90.64%,8.75%,0.61%
+5664,2025,Mar,24,IDFC Bank Ltd.,112.68,91.20%,8.80%,0.00%
+5665,2025,Mar,25,Karur Vysya Bank,90.86,91.97%,7.76%,0.27%
+5666,2025,Mar,26,Tri O Tech Solutions Private Limited,89.61,100.00%,0.00%,0.00%
+5667,2025,Mar,27,The Jammu & Kashmir Bank Limited,88.86,92.45%,6.41%,1.14%
+5668,2025,Mar,28,Bandhan Bank limited,82.99,92.36%,5.16%,2.48%
+5669,2025,Mar,29,AU Small Finance Bank,75.73,87.32%,12.67%,0.00%
+5670,2025,Mar,30,The South Indian Bank Limited,70.22,93.88%,6.04%,0.08%
+5671,2025,Mar,31,Punjab and Sind Bank,55.66,89.85%,9.52%,0.63%
+5680,2025,Mar,32,City Union Bank,54.12,90.75%,9.13%,0.12%
+5672,2025,Mar,33,Ujjivan Small Finance Bank Limited,53.09,93.11%,6.29%,0.60%
+5673,2025,Mar,34,Tamilnad Mercantile Bank Limited,51.92,91.34%,8.14%,0.52%
+5674,2025,Mar,35,JIO Payments Bank Ltd,48.73,78.72%,14.05%,7.23%
+5675,2025,Mar,36,Kerala Gramin Bank,43.54,91.33%,7.35%,1.32%
+5676,2025,Mar,37,Baroda U.P. Bank,43.22,90.27%,7.22%,2.51%
+5677,2025,Mar,38,Telangana Grameena Bank,37.03,83.67%,12.91%,3.42%
+5678,2025,Mar,39,Karnataka Gramin Bank,36,88.58%,10.27%,1.16%
+5679,2025,Mar,40,Maharashtra Gramin Bank,35.59,86.14%,12.37%,1.50%
+5681,2025,Mar,41,RBL Bank Ltd.,34.99,92.49%,6.98%,0.53%
+5682,2025,Mar,42,NSDL Payments Bank Limited,34.89,69.20%,19.22%,11.58%
+5683,2025,Mar,43,Rajasthan Marudhara Gramin Bank,34.54,80.78%,17.51%,1.71%
+5684,2025,Mar,44,DBS Bank India Limited,32.09,91.95%,8.04%,0.01%
+5685,2025,Mar,45,ESAF Small Finance Bank Ltd,31.85,91.50%,4.25%,4.26%
+5686,2025,Mar,46,Equitas Small Finance Bank,31.5,90.20%,9.43%,0.37%
+5687,2025,Mar,47,Saraswat Co-operative Bank,29.58,93.49%,6.01%,0.50%
+5688,2025,Mar,48,Andhra Pragathi Grameena Bank,28.26,83.93%,12.16%,3.91%
+5690,2025,Mar,49,Standard Chartered Bank,27.87,95.83%,4.14%,0.03%
+5689,2025,Mar,50,Sarva Haryana Gramin Bank,23.93,93.63%,4.59%,1.77%
+9361,2025,Apr,1,State Bank of India,"4,850.52",91.83%,7.42%,0.75%
+9362,2025,Apr,2,HDFC Bank Ltd.,"1,471.20",94.26%,5.74%,0.00%
+9364,2025,Apr,3,Bank of Baroda,"1,243.19",89.74%,10.25%,0.01%
+9363,2025,Apr,4,Union Bank of India,"1,139.95",91.34%,8.18%,0.47%
+9366,2025,Apr,5,Punjab National Bank,"1,033.60",90.90%,8.74%,0.36%
+9365,2025,Apr,6,Kotak Mahindra Bank,917.25,90.42%,9.58%,0.00%
+9367,2025,Apr,7,Canara Bank,876.59,91.88%,7.97%,0.14%
+9368,2025,Apr,8,Axis Bank Ltd.,837.82,93.69%,6.30%,0.01%
+9369,2025,Apr,9,ICICI Bank Ltd.,697.48,95.29%,4.68%,0.03%
+9370,2025,Apr,10,Indian Bank,581.43,91.50%,8.50%,0.00%
+9371,2025,Apr,11,Bank Of India,578.05,91.29%,7.79%,0.92%
+9372,2025,Apr,12,Airtel Payments Bank Limited,567.67,83.13%,16.41%,0.46%
+9373,2025,Apr,13,India Post Payments Bank Limited,554.68,86.07%,13.73%,0.21%
+9374,2025,Apr,14,Indian Overseas Bank,288.12,92.05%,7.73%,0.22%
+9375,2025,Apr,15,Central Bank of India,260.39,85.82%,13.54%,0.64%
+9376,2025,Apr,16,UCO Bank,252.89,89.27%,10.40%,0.33%
+9377,2025,Apr,17,Federal Bank Ltd.,245.91,91.50%,8.49%,0.00%
+9378,2025,Apr,18,Fino Payments Bank Ltd.,209.14,86.54%,13.35%,0.10%
+9379,2025,Apr,19,Bank of Maharashtra,205.33,92.15%,7.80%,0.05%
+9380,2025,Apr,20,Indusind Bank Ltd.,199.26,88.17%,11.74%,0.10%
+9381,2025,Apr,21,IDBI Bank Ltd.,195.97,92.72%,7.12%,0.15%
+9382,2025,Apr,22,Yes Bank Ltd.,168.8,89.21%,10.76%,0.03%
+9383,2025,Apr,23,Karnataka Bank,137.3,89.51%,9.22%,1.27%
+9392,2025,Apr,24,IDFC Bank Ltd.,111.75,91.64%,8.35%,0.01%
+9384,2025,Apr,25,Tri O Tech Solutions Private Limited,99.59,100.00%,0.00%,0.00%
+9385,2025,Apr,26,The Jammu & Kashmir Bank Limited,94.27,92.37%,6.58%,1.05%
+9386,2025,Apr,27,Karur Vysya Bank,87.89,92.36%,7.44%,0.20%
+9387,2025,Apr,28,Bandhan Bank limited,82.44,93.75%,5.62%,0.64%
+9388,2025,Apr,29,AU Small Finance Bank,73.95,87.39%,12.34%,0.27%
+9389,2025,Apr,30,The South Indian Bank Limited,66.92,94.08%,5.91%,0.01%
+9390,2025,Apr,31,Punjab and Sind Bank,54.5,90.17%,9.36%,0.47%
+9391,2025,Apr,32,City Union Bank,52.19,90.55%,9.18%,0.27%
+9393,2025,Apr,33,Ujjivan Small Finance Bank Limited,51.6,91.96%,7.09%,0.94%
+9394,2025,Apr,34,Tamilnad Mercantile Bank Limited,50.57,91.59%,8.27%,0.14%
+9395,2025,Apr,35,JIO Payments Bank Ltd,49.43,79.30%,20.13%,0.58%
+9396,2025,Apr,36,Baroda U.P. Bank,43.04,91.80%,6.80%,1.40%
+9397,2025,Apr,37,Kerala Gramin Bank,41.93,91.12%,7.68%,1.20%
+9398,2025,Apr,38,RBL Bank Ltd.,36.09,92.76%,6.80%,0.45%
+9399,2025,Apr,39,Telangana Grameena Bank,36.07,85.88%,12.91%,1.21%
+9400,2025,Apr,40,Maharashtra Gramin Bank,35.66,84.44%,12.84%,2.73%
+9408,2025,Apr,41,Karnataka Gramin Bank,34.52,86.08%,11.12%,2.80%
+9401,2025,Apr,42,Rajasthan Marudhara Gramin Bank,33.47,82.68%,17.01%,0.31%
+9402,2025,Apr,43,NSDL Payments Bank Limited,33.14,78.01%,20.66%,1.32%
+9403,2025,Apr,44,DBS Bank India Limited,31.44,91.81%,8.18%,0.01%
+9404,2025,Apr,45,ESAF Small Finance Bank Ltd,30.46,94.78%,5.17%,0.05%
+9405,2025,Apr,46,Equitas Small Finance Bank,30.39,90.12%,9.44%,0.44%
+9406,2025,Apr,47,Saraswat Co-operative Bank,28.81,94.13%,5.86%,0.00%
+9407,2025,Apr,48,Andhra Pragathi Grameena Bank,28.12,82.07%,12.71%,5.22%
+9409,2025,Apr,49,Standard Chartered Bank,27.01,94.52%,4.50%,0.97%
+9410,2025,Apr,50,Sarva Haryana Gramin Bank,23.95,93.23%,5.04%,1.73%
+9411,2025,May,1,State Bank of India,"4,972.91",93.87%,5.88%,0.25%
+9412,2025,May,2,HDFC Bank Ltd.,"1,512.37",95.02%,4.86%,0.12%
+9415,2025,May,3,Bank of Baroda,"1,262.84",91.27%,8.64%,0.09%
+9414,2025,May,4,Union Bank of India,"1,168.19",93.20%,6.72%,0.09%
+9416,2025,May,5,Punjab National Bank,"1,068.01",92.60%,7.20%,0.20%
+9413,2025,May,6,Kotak Mahindra Bank,927.5,92.40%,7.51%,0.09%
+9417,2025,May,7,Canara Bank,903.21,93.09%,6.84%,0.07%
+9419,2025,May,8,Axis Bank Ltd.,852.6,94.85%,5.15%,0.00%
+9418,2025,May,9,ICICI Bank Ltd.,713.35,96.15%,3.84%,0.01%
+9420,2025,May,10,Indian Bank,593.72,92.95%,6.74%,0.31%
+9421,2025,May,11,Bank Of India,587.21,92.56%,6.44%,0.99%
+9422,2025,May,12,India Post Payments Bank Limited,576.1,89.08%,10.71%,0.21%
+9423,2025,May,13,Airtel Payments Bank Limited,573.79,86.66%,12.92%,0.42%
+9424,2025,May,14,Indian Overseas Bank,298.9,92.95%,6.75%,0.30%
+9425,2025,May,15,Central Bank of India,265.24,88.88%,10.60%,0.52%
+9426,2025,May,16,UCO Bank,259.36,91.65%,8.20%,0.15%
+9427,2025,May,17,Federal Bank Ltd.,251.18,93.02%,6.87%,0.11%
+9428,2025,May,18,Fino Payments Bank Ltd.,213.85,88.43%,11.33%,0.23%
+9429,2025,May,19,Bank of Maharashtra,204.66,93.47%,6.36%,0.18%
+9430,2025,May,20,Indusind Bank Ltd.,203.19,90.35%,9.48%,0.16%
+9431,2025,May,21,IDBI Bank Ltd.,199.11,93.43%,6.10%,0.47%
+9432,2025,May,22,Yes Bank Ltd.,175.35,92.04%,7.87%,0.09%
+9441,2025,May,23,Karnataka Bank,140.77,92.33%,7.45%,0.21%
+9433,2025,May,24,IDFC Bank Ltd.,113.06,93.44%,6.51%,0.05%
+9434,2025,May,25,Tri O Tech Solutions Private Limited,110.06,100.00%,0.00%,0.00%
+9435,2025,May,26,The Jammu & Kashmir Bank Limited,96.68,92.37%,6.45%,1.18%
+9436,2025,May,27,Karur Vysya Bank,90.61,93.23%,6.62%,0.14%
+9437,2025,May,28,Bandhan Bank limited,86.69,94.47%,5.29%,0.24%
+9438,2025,May,29,AU Small Finance Bank,73.85,90.28%,9.43%,0.29%
+9439,2025,May,30,The South Indian Bank Limited,69.84,94.78%,5.11%,0.11%
+9440,2025,May,31,Punjab and Sind Bank,56.71,91.83%,7.64%,0.53%
+9442,2025,May,32,City Union Bank,53.56,92.11%,7.72%,0.17%
+9443,2025,May,33,Ujjivan Small Finance Bank Limited,52.91,93.19%,6.62%,0.19%
+9444,2025,May,34,Tamilnad Mercantile Bank Limited,52.51,92.78%,7.05%,0.17%
+9445,2025,May,35,JIO Payments Bank Ltd,52.13,83.89%,15.36%,0.74%
+9446,2025,May,36,Baroda U.P. Bank,45.69,91.48%,6.48%,2.04%
+9447,2025,May,37,Kerala Gramin Bank,44.18,91.81%,7.17%,1.02%
+9449,2025,May,38,Telangana Grameena Bank,37.79,88.89%,10.41%,0.70%
+9448,2025,May,39,RBL Bank Ltd.,35.46,93.76%,5.57%,0.67%
+9458,2025,May,40,Maharashtra Gramin Bank,35.09,86.13%,12.35%,1.52%
+9451,2025,May,41,NSDL Payments Bank Limited,35.02,84.06%,15.48%,0.45%
+9450,2025,May,42,Karnataka Gramin Bank,34.59,89.38%,9.26%,1.36%
+9452,2025,May,43,Rajasthan Marudhara Gramin Bank,32.88,86.88%,12.50%,0.62%
+9453,2025,May,44,ESAF Small Finance Bank Ltd,32.02,95.76%,4.06%,0.19%
+9454,2025,May,45,DBS Bank India Limited,31.69,93.36%,6.53%,0.12%
+9455,2025,May,46,Equitas Small Finance Bank,30.47,91.32%,8.47%,0.21%
+9456,2025,May,47,Saraswat Co-operative Bank,28.72,95.09%,4.88%,0.04%
+9457,2025,May,48,Andhra Pragathi Grameena Bank,28.62,84.84%,12.31%,2.85%
+9460,2025,May,49,Standard Chartered Bank,28.24,95.89%,3.67%,0.43%
+9459,2025,May,50,Sarva Haryana Gramin Bank,26.07,90.17%,6.96%,2.87%
+8664,2025,Jun,1,State Bank of India,4917.29,93.64%,5.82%,0.54%
+8661,2025,Jun,2,HDFC Bank Ltd.,1472.04,95.30%,4.62%,0.08%
+8662,2025,Jun,3,Bank of Baroda,1239.11,91.09%,8.88%,0.03%
+8665,2025,Jun,4,Union Bank of India,1144.76,92.95%,6.94%,0.11%
+8663,2025,Jun,5,Punjab National Bank,1053,92.38%,7.59%,0.02%
+8667,2025,Jun,6,Kotak Mahindra Bank,906.5,92.48%,7.49%,0.04%
+8666,2025,Jun,7,Canara Bank,889.37,92.85%,6.83%,0.32%
+8668,2025,Jun,8,Axis Bank Ltd.,834.65,94.52%,5.12%,0.36%
+8669,2025,Jun,9,ICICI Bank Ltd.,696.88,96.24%,3.74%,0.03%
+8670,2025,Jun,10,Indian Bank,586.64,93.23%,6.69%,0.08%
+8671,2025,Jun,11,India Post Payments Bank Limited,580.38,88.95%,10.65%,0.41%
+8672,2025,Jun,12,Bank Of India,570.58,92.87%,5.83%,1.30%
+8673,2025,Jun,13,Airtel Payments Bank Limited,569.33,87.08%,12.52%,0.40%
+8680,2025,Jun,14,Indian Overseas Bank,298.47,92.76%,6.78%,0.45%
+8674,2025,Jun,15,Central Bank of India,265.57,91.64%,7.94%,0.42%
+8675,2025,Jun,16,UCO Bank,254.42,91.81%,7.78%,0.41%
+8676,2025,Jun,17,Federal Bank Ltd.,242.1,93.38%,6.60%,0.02%
+8677,2025,Jun,18,Fino Payments Bank Ltd.,209.27,87.38%,11.74%,0.88%
+8678,2025,Jun,19,Bank of Maharashtra,200.61,93.59%,6.38%,0.03%
+8679,2025,Jun,20,Indusind Bank Ltd.,196.57,89.94%,9.41%,0.64%
+8688,2025,Jun,21,IDBI Bank Ltd.,193.91,93.65%,6.08%,0.27%
+8681,2025,Jun,22,Yes Bank Ltd.,180.35,92.55%,7.37%,0.08%
+8682,2025,Jun,23,Karnataka Bank,138.5,92.41%,7.34%,0.25%
+8683,2025,Jun,24,Tri O Tech Solutions Private Limited,112.44,100.00%,0.00%,0.00%
+8684,2025,Jun,25,IDFC Bank Ltd.,112.34,93.54%,6.32%,0.14%
+8685,2025,Jun,26,The Jammu & Kashmir Bank Limited,97.27,93.34%,5.92%,0.73%
+8686,2025,Jun,27,Karur Vysya Bank,89.99,93.12%,6.59%,0.29%
+8687,2025,Jun,28,Bandhan Bank limited,84.89,94.23%,5.28%,0.49%
+8697,2025,Jun,29,AU Small Finance Bank,72.91,90.35%,9.61%,0.04%
+8689,2025,Jun,30,The South Indian Bank Limited,68.49,94.67%,5.13%,0.19%
+8690,2025,Jun,31,Punjab and Sind Bank,55.07,91.18%,7.76%,1.06%
+8691,2025,Jun,32,City Union Bank,52.89,92.20%,7.59%,0.20%
+8692,2025,Jun,33,Ujjivan Small Finance Bank Limited,52.39,91.45%,8.25%,0.30%
+8693,2025,Jun,34,Tamilnad Mercantile Bank Limited,52.32,93.04%,6.81%,0.15%
+8694,2025,Jun,35,JIO Payments Bank Ltd,52.13,85.91%,13.08%,1.01%
+8695,2025,Jun,36,Baroda U.P. Bank,44.19,93.21%,5.56%,1.23%
+8696,2025,Jun,37,Kerala Gramin Bank,43.3,91.63%,6.78%,1.58%
+8698,2025,Jun,38,Telangana Grameena Bank,41.11,87.07%,10.14%,2.79%
+8699,2025,Jun,39,NSDL Payments Bank Limited,38.69,85.05%,14.21%,0.74%
+8700,2025,Jun,40,Karnataka Gramin Bank,34.24,88.11%,9.33%,2.56%
+8701,2025,Jun,41,Maharashtra Gramin Bank,34.01,86.29%,12.86%,0.85%
+8702,2025,Jun,42,Rajasthan Marudhara Gramin Bank,33.3,86.73%,11.81%,1.47%
+8703,2025,Jun,43,RBL Bank Ltd.,32.16,93.89%,5.88%,0.23%
+8704,2025,Jun,44,ESAF Small Finance Bank Ltd,31.54,95.88%,4.02%,0.10%
+8705,2025,Jun,45,DBS Bank India Limited,30.55,93.29%,6.52%,0.19%
+8709,2025,Jun,46,Andhra Pragathi Grameena Bank,29.66,83.04%,12.70%,4.26%
+8710,2025,Jun,47,Equitas Small Finance Bank,28.87,91.34%,8.66%,0.00%
+8706,2025,Jun,48,Saraswat Co-operative Bank,28.21,94.61%,5.30%,0.08%
+8707,2025,Jun,49,Sarva Haryana Gramin Bank,24.99,94.60%,4.55%,0.84%
+8708,2025,Jun,50,Standard Chartered Bank,24.78,95.78%,3.88%,0.33%
+8711,2025,Jul,1,State Bank of India,5214.74,93.22%,6.17%,0.61%
+8713,2025,Jul,2,HDFC Bank Ltd.,1543.98,95.16%,4.76%,0.08%
+8712,2025,Jul,3,Bank of Baroda,1328.01,90.70%,9.08%,0.22%
+8714,2025,Jul,4,Union Bank of India,1200.25,92.81%,6.98%,0.20%
+8715,2025,Jul,5,Punjab National Bank,1106.8,91.41%,8.39%,0.19%
+8716,2025,Jul,6,Kotak Mahindra Bank,960.38,92.29%,7.69%,0.02%
+8717,2025,Jul,7,Canara Bank,942.67,92.65%,7.11%,0.24%
+8718,2025,Jul,8,Axis Bank Ltd.,875.5,94.64%,5.33%,0.04%
+8719,2025,Jul,9,ICICI Bank Ltd.,735.99,96.08%,3.89%,0.02%
+8720,2025,Jul,10,India Post Payments Bank Limited,637.61,88.72%,11.16%,0.12%
+8721,2025,Jul,11,Indian Bank,631.57,92.54%,7.21%,0.25%
+8722,2025,Jul,12,Airtel Payments Bank Limited,615.75,85.84%,14.06%,0.11%
+8723,2025,Jul,13,Bank Of India,606.19,91.22%,6.34%,2.44%
+8731,2025,Jul,14,Indian Overseas Bank,322.83,91.31%,7.92%,0.76%
+8724,2025,Jul,15,Central Bank of India,292.2,91.16%,8.03%,0.81%
+8725,2025,Jul,16,UCO Bank,273.67,91.41%,8.42%,0.18%
+8726,2025,Jul,17,Federal Bank Ltd.,257.37,93.18%,6.71%,0.11%
+8727,2025,Jul,18,Fino Payments Bank Ltd.,223,86.83%,12.53%,0.64%
+8728,2025,Jul,19,Bank of Maharashtra,213.67,93.27%,6.60%,0.13%
+8729,2025,Jul,20,Indusind Bank Ltd.,211.2,89.96%,9.93%,0.10%
+8730,2025,Jul,21,IDBI Bank Ltd.,204.29,93.45%,6.33%,0.22%
+8739,2025,Jul,22,Yes Bank Ltd.,203.24,92.22%,7.68%,0.11%
+8732,2025,Jul,23,Karnataka Bank,140.62,92.18%,7.41%,0.41%
+8733,2025,Jul,24,Tri O Tech Solutions Private Limited,124.55,100.00%,0.00%,0.00%
+8734,2025,Jul,25,IDFC Bank Ltd.,118.94,93.26%,6.55%,0.18%
+8735,2025,Jul,26,The Jammu & Kashmir Bank Limited,106.4,88.64%,5.56%,5.79%
+8736,2025,Jul,27,Karur Vysya Bank,95.01,92.55%,6.64%,0.81%
+8737,2025,Jul,28,Bandhan Bank limited,90.18,93.92%,5.41%,0.67%
+8738,2025,Jul,29,AU Small Finance Bank,77.71,89.21%,10.11%,0.68%
+8747,2025,Jul,30,The South Indian Bank Limited,72.87,94.68%,5.08%,0.24%
+8740,2025,Jul,31,JIO Payments Bank Ltd,58.03,86.07%,12.54%,1.39%
+8741,2025,Jul,32,Punjab and Sind Bank,57.19,90.96%,8.17%,0.87%
+8742,2025,Jul,33,City Union Bank,56.65,92.30%,7.56%,0.14%
+8743,2025,Jul,34,Tamilnad Mercantile Bank Limited,55.91,91.44%,7.29%,1.27%
+8744,2025,Jul,35,Ujjivan Small Finance Bank Limited,54.99,89.92%,8.92%,1.16%
+8745,2025,Jul,36,Baroda U.P. Bank,48.24,92.71%,5.61%,1.68%
+8746,2025,Jul,37,Kerala Gramin Bank,46.93,91.33%,7.04%,1.64%
+8755,2025,Jul,38,NSDL Payments Bank Limited,45.7,84.88%,14.23%,0.89%
+8748,2025,Jul,39,Telangana Grameena Bank,40.36,88.11%,10.35%,1.54%
+8749,2025,Jul,40,Maharashtra Gramin Bank,37.37,84.63%,13.82%,1.56%
+8750,2025,Jul,41,Rajasthan Marudhara Gramin Bank,36.15,85.28%,12.34%,2.38%
+8751,2025,Jul,42,Karnataka Gramin Bank,34.96,89.09%,10.03%,0.88%
+8752,2025,Jul,43,ESAF Small Finance Bank Ltd,33.38,95.70%,4.26%,0.04%
+8753,2025,Jul,44,Andhra Pragathi Grameena Bank,31.91,82.27%,13.96%,3.78%
+8754,2025,Jul,45,DBS Bank India Limited,31.81,93.09%,6.76%,0.15%
+8759,2025,Jul,46,RBL Bank Ltd.,31.22,92.43%,7.09%,0.48%
+8760,2025,Jul,47,Equitas Small Finance Bank,30.07,91.14%,8.86%,0.01%
+8756,2025,Jul,48,Saraswat Co-operative Bank,29.63,94.75%,5.11%,0.15%
+8757,2025,Jul,49,Sarva Haryana Gramin Bank,26.28,94.29%,4.70%,1.01%
+8758,2025,Jul,50,Standard Chartered Bank,23.69,95.49%,4.22%,0.30%
+9785,2025,Aug,1,State Bank of India,"5,368.74",93.66%,5.92%,0.42%
+9786,2025,Aug,2,HDFC Bank Ltd.,"1,581.09",95.37%,4.63%,0.01%
+9787,2025,Aug,3,Bank of Baroda,"1,369.53",91.44%,8.50%,0.05%
+9788,2025,Aug,4,Union Bank of India,"1,233.20",92.23%,7.02%,0.75%
+9789,2025,Aug,5,Punjab National Bank,"1,131.31",91.20%,8.61%,0.19%
+9790,2025,Aug,6,Kotak Mahindra Bank,978.17,92.39%,7.47%,0.13%
+9791,2025,Aug,7,Canara Bank,970.63,92.73%,6.92%,0.36%
+9792,2025,Aug,8,Axis Bank Ltd.,902.87,94.96%,5.03%,0.02%
+9793,2025,Aug,9,ICICI Bank Ltd.,752.78,95.66%,3.82%,0.52%
+9794,2025,Aug,10,India Post Payments Bank Limited,674.59,87.92%,11.15%,0.93%
+9795,2025,Aug,11,Indian Bank,653.87,93.05%,6.81%,0.14%
+9796,2025,Aug,12,Airtel Payments Bank Limited,637.23,85.83%,14.05%,0.12%
+9797,2025,Aug,13,Bank Of India,605.10,88.96%,6.72%,4.32%
+9798,2025,Aug,14,Indian Overseas Bank,330.15,92.90%,6.47%,0.64%
+9799,2025,Aug,15,Central Bank of India,307.77,91.12%,7.81%,1.08%
+9800,2025,Aug,16,UCO Bank,283.93,91.70%,7.93%,0.37%
+9801,2025,Aug,17,Federal Bank Ltd.,266.43,93.11%,6.30%,0.59%
+9802,2025,Aug,18,Fino Payments Bank Ltd.,237.47,86.17%,12.42%,1.42%
+9803,2025,Aug,19,Bank of Maharashtra,218.97,93.57%,6.37%,0.06%
+9804,2025,Aug,20,Indusind Bank Ltd.,216.95,90.15%,9.59%,0.26%
+9805,2025,Aug,21,IDBI Bank Ltd.,206.69,92.78%,6.38%,0.83%
+9806,2025,Aug,22,Yes Bank Ltd.,177.66,91.49%,8.37%,0.15%
+9807,2025,Aug,23,Karnataka Bank,142.00,92.82%,7.11%,0.07%
+9808,2025,Aug,24,Tri O Tech Solutions Private Limited,134.92,100.00%,0.00%,0.00%
+9809,2025,Aug,25,IDFC Bank Ltd.,120.47,93.64%,6.28%,0.08%
+9810,2025,Aug,26,The Jammu & Kashmir Bank Limited,99.01,93.01%,5.82%,1.17%
+9811,2025,Aug,27,Karur Vysya Bank,95.13,92.90%,6.51%,0.59%
+9812,2025,Aug,28,Bandhan Bank limited,92.44,94.48%,5.37%,0.15%
+9813,2025,Aug,29,AU Small Finance Bank,79.26,88.14%,9.53%,2.33%
+9814,2025,Aug,30,The South Indian Bank Limited,76.06,95.03%,4.73%,0.24%
+9815,2025,Aug,31,JIO Payments Bank Ltd,61.01,84.15%,12.30%,3.55%
+9816,2025,Aug,32,Punjab and Sind Bank,59.04,90.64%,8.50%,0.86%
+9817,2025,Aug,33,City Union Bank,57.26,92.59%,7.30%,0.11%
+9818,2025,Aug,34,Tamilnad Mercantile Bank Limited,55.86,92.16%,6.56%,1.28%
+9819,2025,Aug,35,Ujjivan Small Finance Bank Limited,54.77,90.46%,8.26%,1.28%
+9820,2025,Aug,36,Baroda U.P. Bank,53.78,87.67%,4.69%,7.63%
+9821,2025,Aug,37,NSDL Payments Bank Limited,51.33,85.08%,13.62%,1.30%
+9822,2025,Aug,38,Kerala Gramin Bank,50.92,90.77%,6.54%,2.69%
+9823,2025,Aug,39,Telangana Grameena Bank,40.42,88.02%,9.51%,2.47%
+9824,2025,Aug,40,Maharashtra Gramin Bank,38.08,83.77%,13.79%,2.44%
+9825,2025,Aug,41,ESAF Small Finance Bank Ltd,34.96,95.92%,4.01%,0.08%
+9826,2025,Aug,42,Karnataka Gramin Bank,34.89,88.91%,9.83%,1.26%
+9827,2025,Aug,43,Rajasthan Marudhara Gramin Bank,32.73,85.57%,11.74%,2.69%
+9828,2025,Aug,44,RBL Bank Ltd.,32.15,92.71%,6.73%,0.56%
+9829,2025,Aug,45,Andhra Pragathi Grameena Bank,32.07,83.11%,13.12%,3.77%
+9830,2025,Aug,46,DBS Bank India Limited,31.37,92.08%,6.44%,1.48%
+9831,2025,Aug,47,Saraswat Co-operative Bank,30.02,94.06%,4.57%,1.37%
+9832,2025,Aug,48,Equitas Small Finance Bank,29.43,91.02%,8.64%,0.33%
+9834,2025,Aug,49,Axis Bank Credit Card,28.41,95.02%,4.91%,0.08%
+9833,2025,Aug,50,Sarva Haryana Gramin Bank,26.50,92.03%,4.46%,3.51%
+9835,2025,Sep,1,State Bank of India,"5,275.12",93.04%,6.32%,0.64%
+9836,2025,Sep,2,HDFC Bank Ltd.,"1,536.13",95.06%,4.94%,0.01%
+9837,2025,Sep,3,Bank of Baroda,"1,356.34",91.15%,8.73%,0.13%
+9838,2025,Sep,4,Union Bank of India,"1,215.12",92.80%,7.15%,0.05%
+9839,2025,Sep,5,Punjab National Bank,"1,118.17",89.93%,9.93%,0.14%
+9840,2025,Sep,6,Kotak Mahindra Bank,965.85,92.30%,7.60%,0.10%
+9841,2025,Sep,7,Canara Bank,962.60,92.52%,7.19%,0.28%
+9842,2025,Sep,8,Axis Bank Ltd.,902.48,94.95%,5.04%,0.01%
+9843,2025,Sep,9,ICICI Bank Ltd.,730.11,95.92%,4.07%,0.01%
+9844,2025,Sep,10,India Post Payments Bank Limited,657.46,85.38%,13.18%,1.44%
+9845,2025,Sep,11,Indian Bank,647.09,92.65%,7.16%,0.20%
+9846,2025,Sep,12,Airtel Payments Bank Limited,626.60,84.66%,15.11%,0.23%
+9847,2025,Sep,13,Bank Of India,603.94,93.55%,6.26%,0.19%
+9848,2025,Sep,14,Indian Overseas Bank,329.04,93.42%,6.32%,0.26%
+9849,2025,Sep,15,Central Bank of India,311.91,91.34%,7.99%,0.66%
+9850,2025,Sep,16,UCO Bank,281.68,90.75%,8.47%,0.79%
+9851,2025,Sep,17,Federal Bank Ltd.,259.32,93.47%,6.48%,0.05%
+9852,2025,Sep,18,Fino Payments Bank Ltd.,231.13,85.06%,13.61%,1.32%
+9853,2025,Sep,19,Indusind Bank Ltd.,213.90,89.60%,10.10%,0.30%
+9854,2025,Sep,20,Bank of Maharashtra,213.37,93.20%,6.49%,0.30%
+9855,2025,Sep,21,IDBI Bank Ltd.,201.57,93.14%,6.35%,0.51%
+9856,2025,Sep,22,Yes Bank Ltd.,163.15,90.69%,9.17%,0.14%
+9857,2025,Sep,23,Karnataka Bank,141.24,92.61%,7.22%,0.16%
+9858,2025,Sep,24,Tri O Tech Solutions Private Limited,139.13,100.00%,0.00%,0.00%
+9859,2025,Sep,25,IDFC Bank Ltd.,114.40,93.30%,6.67%,0.03%
+9860,2025,Sep,26,The Jammu & Kashmir Bank Limited,94.62,93.33%,6.20%,0.47%
+9861,2025,Sep,27,Karur Vysya Bank,92.71,92.73%,6.88%,0.40%
+9862,2025,Sep,28,BANDHAN BANK LIMITED,91.72,94.77%,4.91%,0.32%
+9863,2025,Sep,29,AU Small Finance Bank,77.16,89.48%,9.86%,0.66%
+10536,2025,Sep,30,HDFC Bank Credit Card HCB,63.77,95.82%,4.15%,0.03%
+9864,2025,Sep,30,The South Indian Bank Limited,73.96,94.74%,4.96%,0.30%
+9865,2025,Sep,31,JIO Payments Bank Ltd,63.71,86.30%,13.00%,0.70%
+9866,2025,Sep,32,Punjab and Sind Bank,59.04,90.10%,8.39%,1.51%
+9867,2025,Sep,33,City Union Bank,56.06,92.58%,7.27%,0.15%
+9868,2025,Sep,34,Tamilnad Mercantile Bank Limited,55.19,92.93%,6.80%,0.28%
+9869,2025,Sep,35,Baroda U.P. Bank,54.02,85.15%,4.64%,10.22%
+9870,2025,Sep,36,Ujjivan Small Finance Bank Limited,53.83,91.01%,8.54%,0.45%
+9871,2025,Sep,37,NSDL Payments Bank Limited,50.72,83.80%,14.81%,1.40%
+9872,2025,Sep,38,Kerala Gramin Bank,49.94,87.81%,6.32%,5.88%
+10535,2025,Sep,40,SBI Cards and Payment Services Limited,44.04,95.53%,4.30%,0.18%
+9873,2025,Sep,41,Rajasthan Marudhara Gramin Bank,42.78,86.27%,11.97%,1.76%
+9874,2025,Sep,42,Telangana Grameena Bank,39.87,88.26%,9.30%,2.44%
+9875,2025,Sep,43,ESAF Small Finance Bank Ltd,34.03,95.80%,4.06%,0.14%
+9883,2025,Sep,44,ICICI Bank Credit Card,32.88,95.93%,4.02%,0.05%
+9876,2025,Sep,45,Andhra Pragathi Grameena Bank,31.46,83.27%,13.51%,3.22%
+9877,2025,Sep,46,Karnataka Gramin Bank,31.17,83.04%,11.11%,5.85%
+9878,2025,Sep,47,Maharashtra Gramin Bank,30.47,83.19%,13.69%,3.12%
+9879,2025,Sep,48,DBS Bank India Limited,30.33,93.33%,6.61%,0.07%
+9880,2025,Sep,49,RBL Bank Ltd.,29.74,92.70%,6.77%,0.53%
+9881,2025,Sep,50,Saraswat Co-operative Bank,29.27,94.81%,4.68%,0.51%
+11087,2025,Oct,1,State Bank of India,"5,531.27",92.89%,6.56%,0.55%
+11088,2025,Oct,2,HDFC Bank Ltd.,"1,638.91",95.09%,4.89%,0.02%
+11089,2025,Oct,3,Bank of Baroda,"1,438.02",91.21%,8.75%,0.04%
+11090,2025,Oct,4,Union Bank of India,"1,282.39",92.53%,7.43%,0.04%
+11091,2025,Oct,5,Punjab National Bank,"1,156.34",90.06%,9.73%,0.21%
+11092,2025,Oct,6,Kotak Mahindra Bank,"1,031.11",92.04%,7.93%,0.03%
+11093,2025,Oct,7,Canara Bank,"1,014.04",92.52%,7.42%,0.06%
+11094,2025,Oct,8,Axis Bank Ltd.,954.46,94.92%,5.08%,0.00%
+11095,2025,Oct,9,ICICI Bank Ltd.,769.72,95.94%,4.05%,0.01%
+11096,2025,Oct,10,India Post Payments Bank Limited,712.41,85.72%,13.54%,0.74%
+11097,2025,Oct,11,Indian Bank,687.32,92.42%,7.47%,0.11%
+11098,2025,Oct,12,Airtel Payments Bank Limited,671.92,83.17%,16.77%,0.06%
+11099,2025,Oct,13,Bank Of India,642.99,93.23%,6.46%,0.31%
+11100,2025,Oct,14,Indian Overseas Bank,350.56,93.12%,6.82%,0.07%
+11101,2025,Oct,15,Central Bank of India,333.63,90.91%,8.58%,0.51%
+11102,2025,Oct,16,UCO Bank,296.04,90.21%,9.46%,0.33%
+11103,2025,Oct,17,Federal Bank Ltd.,273.16,93.13%,6.84%,0.04%
+11104,2025,Oct,18,Fino Payments Bank Ltd.,248.52,83.26%,14.88%,1.86%
+11105,2025,Oct,19,Bank of Maharashtra,230.93,93.50%,6.37%,0.13%
+11106,2025,Oct,20,Indusind Bank Ltd.,225.19,88.93%,10.76%,0.31%
+11107,2025,Oct,21,IDBI Bank Ltd.,210.68,93.70%,5.93%,0.37%
+11108,2025,Oct,22,Yes Bank Ltd.,189.91,91.86%,8.05%,0.09%
+11109,2025,Oct,23,Karnataka Bank,147.34,92.27%,7.53%,0.20%
+11110,2025,Oct,24,Tri O Tech Solutions Private Limited,145.04,100.00%,0.00%,0.00%
+11111,2025,Oct,25,IDFC Bank Ltd.,121.18,92.94%,6.95%,0.12%
+11112,2025,Oct,26,The Jammu & Kashmir Bank Limited,103.76,92.63%,6.05%,1.32%
+11113,2025,Oct,27,Karur Vysya Bank,95.19,92.21%,7.40%,0.38%
+11114,2025,Oct,28,BANDHAN BANK LIMITED,94.16,94.98%,4.68%,0.34%
+11115,2025,Oct,29,AU Small Finance Bank,82.21,87.77%,10.42%,1.81%
+11116,2025,Oct,30,The South Indian Bank Limited,76.87,94.75%,5.19%,0.06%
+11117,2025,Oct,31,JIO Payments Bank Ltd,71.17,85.77%,13.86%,0.37%
+11118,2025,Oct,32,Punjab and Sind Bank,61.44,86.20%,8.82%,4.98%
+11119,2025,Oct,33,Uttar Pradesh Gramin Bank,61.35,89.55%,5.84%,4.61%
+11120,2025,Oct,34,NSDL Payments Bank Limited,58.08,82.56%,17.11%,0.33%
+11121,2025,Oct,35,City Union Bank,57.97,92.33%,7.51%,0.16%
+11122,2025,Oct,36,Tamilnad Mercantile Bank Limited,57.59,92.63%,6.98%,0.39%
+11123,2025,Oct,37,Ujjivan Small Finance Bank Limited,56.36,90.20%,9.18%,0.62%
+11124,2025,Oct,38,Kerala Gramin Bank,51.97,91.01%,6.91%,2.08%
+11125,2025,Oct,39,Rajasthan Gramin Bank,47.67,86.98%,12.21%,0.81%
+11126,2025,Oct,40,Karnataka Gramin Bank,44.83,83.94%,12.24%,3.82%
+11127,2025,Oct,41,Telangana Grameena Bank,42.49,87.93%,10.00%,2.07%
+11128,2025,Oct,42,Maharashtra Gramin Bank,37.14,85.22%,13.29%,1.49%
+11129,2025,Oct,43,ESAF Small Finance Bank Ltd,35.02,95.61%,4.16%,0.23%
+11130,2025,Oct,44,Slice Small Finance Bank Limited,34.08,95.78%,3.89%,0.33%
+11131,2025,Oct,45,Saraswat Co-operative Bank,32.19,94.70%,4.70%,0.59%
+11132,2025,Oct,46,DBS Bank India Limited,31.38,92.84%,7.15%,0.01%
+11133,2025,Oct,47,RBL Bank Ltd.,29.59,91.84%,8.06%,0.10%
+11134,2025,Oct,48,Equitas Small Finance Bank,29.10,91.05%,8.67%,0.28%
+11135,2025,Oct,49,Sarva Haryana Gramin Bank,27.74,92.99%,6.01%,1.00%
+11136,2025,Oct,50,Standard Chartered Bank,23.00,96.32%,3.62%,0.06%
+11137,2025,Nov,1,State Bank of India,"5,514.06",92.79%,6.92%,0.29%
+11138,2025,Nov,2,HDFC Bank Ltd.,"1,587.84",94.88%,5.10%,0.02%
+11139,2025,Nov,3,Bank of Baroda,"1,420.10",90.48%,9.41%,0.11%
+11140,2025,Nov,4,Union Bank of India,"1,274.78",91.99%,7.88%,0.14%
+11141,2025,Nov,5,Punjab National Bank,"1,130.68",90.30%,9.43%,0.28%
+11142,2025,Nov,6,Canara Bank,"1,012.47",91.63%,7.70%,0.67%
+11143,2025,Nov,7,Kotak Mahindra Bank,"1,010.55",91.41%,8.21%,0.38%
+11144,2025,Nov,8,Axis Bank Ltd.,989.22,94.98%,5.02%,0.00%
+11145,2025,Nov,9,ICICI Bank Ltd.,743.57,95.93%,3.98%,0.09%
+11146,2025,Nov,10,India Post Payments Bank Limited,722.11,85.09%,14.21%,0.70%
+11147,2025,Nov,11,Indian Bank,688.17,91.09%,8.63%,0.28%
+11148,2025,Nov,12,Airtel Payments Bank Limited,655.90,81.72%,18.05%,0.23%
+11149,2025,Nov,13,Bank Of India,637.79,92.42%,6.92%,0.66%
+11150,2025,Nov,14,Indian Overseas Bank,353.99,91.16%,6.79%,2.05%
+11151,2025,Nov,15,Central Bank of India,334.49,90.40%,8.67%,0.93%
+11152,2025,Nov,16,UCO Bank,293.38,89.80%,10.11%,0.09%
+11153,2025,Nov,17,Federal Bank Ltd.,270.16,92.86%,7.11%,0.03%
+11154,2025,Nov,18,Fino Payments Bank Ltd.,242.83,81.31%,17.35%,1.34%
+11155,2025,Nov,19,Bank of Maharashtra,228.31,93.27%,6.65%,0.08%
+11156,2025,Nov,20,Indusind Bank Ltd.,218.34,87.95%,11.30%,0.74%
+11157,2025,Nov,21,IDBI Bank Ltd.,205.90,93.76%,6.10%,0.14%
+11158,2025,Nov,22,Yes Bank Ltd.,175.69,90.99%,8.83%,0.17%
+11159,2025,Nov,23,Tri O Tech Solutions Private Limited,148.71,100.00%,0.00%,0.00%
+11160,2025,Nov,24,Karnataka Bank,147.88,92.20%,7.66%,0.13%
+11161,2025,Nov,25,IDFC Bank Ltd.,121.41,92.87%,7.08%,0.05%
+11162,2025,Nov,26,The Jammu & Kashmir Bank Limited,102.21,92.45%,6.32%,1.23%
+11163,2025,Nov,27,Karur Vysya Bank,95.46,92.91%,6.97%,0.12%
+11164,2025,Nov,28,BANDHAN BANK LIMITED,92.91,94.34%,4.54%,1.12%
+11165,2025,Nov,29,AU Small Finance Bank,79.93,88.12%,10.93%,0.95%
+11166,2025,Nov,30,The South Indian Bank Limited,77.11,94.27%,5.49%,0.24%
+11167,2025,Nov,31,JIO Payments Bank Ltd,75.81,82.97%,15.06%,1.97%
+11168,2025,Nov,32,Uttar Pradesh Gramin Bank,65.09,91.70%,4.80%,3.50%
+11169,2025,Nov,33,Punjab and Sind Bank,59.84,90.13%,9.04%,0.83%
+11170,2025,Nov,34,NSDL Payments Bank Limited,58.75,81.88%,17.43%,0.69%
+11171,2025,Nov,35,City Union Bank,57.73,92.19%,7.72%,0.08%
+11172,2025,Nov,36,Tamilnad Mercantile Bank Limited,57.69,92.37%,7.18%,0.45%
+11173,2025,Nov,37,Ujjivan Small Finance Bank Limited,55.38,90.12%,9.66%,0.22%
+11174,2025,Nov,38,Kerala Gramin Bank,52.13,92.25%,6.96%,0.78%
+11175,2025,Nov,39,Rajasthan Gramin Bank,49.22,84.89%,12.28%,2.83%
+11176,2025,Nov,40,Karnataka Gramin Bank,48.12,87.01%,10.70%,2.29%
+11177,2025,Nov,41,Telangana Grameena Bank,44.51,88.25%,10.18%,1.57%
+11178,2025,Nov,42,Slice Small Finance Bank Limited,40.67,95.52%,4.28%,0.20%
+11179,2025,Nov,43,Maharashtra Gramin Bank,37.47,85.79%,13.44%,0.76%
+11180,2025,Nov,44,ESAF Small Finance Bank Ltd,34.85,95.30%,4.07%,0.64%
+11181,2025,Nov,45,Andhra Pradesh Grameena Bank,31.72,89.48%,8.96%,1.56%
+11182,2025,Nov,46,Saraswat Co-operative Bank,31.18,94.43%,5.13%,0.44%
+11183,2025,Nov,47,DBS Bank India Limited,30.93,92.40%,7.47%,0.13%
+11184,2025,Nov,48,RBL Bank Ltd.,28.73,91.68%,7.94%,0.38%
+11185,2025,Nov,49,Equitas Small Finance Bank,28.07,90.71%,9.09%,0.20%
+11186,2025,Nov,50,Sarva Haryana Gramin Bank,26.58,92.15%,7.47%,0.39%
+11237,2025,Dec,1,State Bank of India,"5,833.74",91.89%,7.54%,0.57%
+11238,2025,Dec,2,HDFC Bank Ltd.,"1,654.30",94.30%,5.67%,0.03%
+11239,2025,Dec,3,Bank of Baroda,"1,514.50",89.57%,10.32%,0.11%
+11240,2025,Dec,4,Union Bank of India,"1,346.98",90.75%,8.66%,0.58%
+11241,2025,Dec,5,Punjab National Bank,"1,206.23",89.29%,10.15%,0.56%
+11242,2025,Dec,6,Axis Bank Ltd.,"1,107.12",94.87%,5.12%,0.01%
+11243,2025,Dec,7,Canara Bank,"1,076.87",90.95%,8.24%,0.80%
+11244,2025,Dec,8,Kotak Mahindra Bank,"1,075.99",90.79%,9.19%,0.01%
+11245,2025,Dec,9,ICICI Bank Ltd.,777.48,95.74%,4.20%,0.05%
+11246,2025,Dec,10,India Post Payments Bank Limited,770.88,84.39%,14.98%,0.63%
+11247,2025,Dec,11,Indian Bank,728.78,91.08%,8.69%,0.22%
+11248,2025,Dec,12,Airtel Payments Bank Limited,713.93,80.83%,18.93%,0.24%
+11249,2025,Dec,13,Bank Of India,675.44,92.49%,7.29%,0.22%
+11250,2025,Dec,14,Indian Overseas Bank,373.86,91.34%,7.65%,1.01%
+11251,2025,Dec,15,Central Bank of India,361.51,89.74%,9.46%,0.81%
+11252,2025,Dec,16,UCO Bank,311.19,89.39%,10.46%,0.15%
+11253,2025,Dec,17,Federal Bank Ltd.,287.32,92.27%,7.62%,0.11%
+11254,2025,Dec,18,Fino Payments Bank Ltd.,257.61,81.75%,17.75%,0.51%
+11255,2025,Dec,19,Bank of Maharashtra,241.41,92.50%,7.23%,0.27%
+11256,2025,Dec,20,Indusind Bank Ltd.,232.46,87.60%,12.15%,0.25%
+11257,2025,Dec,21,IDBI Bank Ltd.,216.21,92.87%,6.73%,0.40%
+11258,2025,Dec,22,Yes Bank Ltd.,182.31,90.49%,9.39%,0.12%
+11259,2025,Dec,23,Karnataka Bank,158.04,91.61%,8.24%,0.15%
+11260,2025,Dec,24,Tri O Tech Solutions Private Limited,157.89,100.00%,0.00%,0.00%
+11261,2025,Dec,25,IDFC Bank Ltd.,126.76,92.29%,7.68%,0.03%
+11262,2025,Dec,26,The Jammu & Kashmir Bank Limited,107.49,92.54%,6.96%,0.50%
+11263,2025,Dec,27,Karur Vysya Bank,102.37,92.51%,7.37%,0.12%
+11264,2025,Dec,28,BANDHAN BANK LIMITED,97.47,95.42%,4.58%,0.00%
+11265,2025,Dec,29,JIO Payments Bank Ltd,85.37,80.99%,16.26%,2.75%
+11266,2025,Dec,30,AU Small Finance Bank,85.25,88.18%,11.66%,0.16%
+11267,2025,Dec,31,The South Indian Bank Limited,81.38,94.38%,5.58%,0.04%
+11268,2025,Dec,32,Uttar Pradesh Gramin Bank,71.45,91.42%,4.52%,4.06%
+11269,2025,Dec,33,NSDL Payments Bank Limited,67.06,79.15%,18.67%,2.19%
+11270,2025,Dec,34,Punjab and Sind Bank,62.97,87.64%,10.95%,1.41%
+11271,2025,Dec,35,Tamilnad Mercantile Bank Limited,62.47,91.74%,7.44%,0.83%
+11272,2025,Dec,36,City Union Bank,61.25,91.82%,8.11%,0.07%
+11273,2025,Dec,37,Ujjivan Small Finance Bank Limited,59.73,88.34%,11.50%,0.16%
+11274,2025,Dec,38,Kerala Gramin Bank,55.20,92.26%,7.43%,0.31%
+11275,2025,Dec,39,Rajasthan Gramin Bank,54.91,84.05%,12.66%,3.29%
+11276,2025,Dec,40,Karnataka Gramin Bank,53.94,88.85%,10.88%,0.27%
+11277,2025,Dec,41,Slice Small Finance Bank Limited,48.39,95.36%,4.51%,0.12%
+11278,2025,Dec,42,Telangana Grameena Bank,47.72,88.63%,10.65%,0.71%
+11279,2025,Dec,43,Andhra Pradesh Grameena Bank,39.67,91.41%,7.66%,0.93%
+11280,2025,Dec,44,Maharashtra Gramin Bank,39.27,84.54%,13.94%,1.52%
+11281,2025,Dec,45,ESAF Small Finance Bank Ltd,36.95,95.86%,3.85%,0.30%
+11282,2025,Dec,46,Saraswat Co-operative Bank,33.09,94.17%,5.28%,0.56%
+11283,2025,Dec,47,DBS Bank India Limited,32.42,91.93%,8.02%,0.05%
+11284,2025,Dec,48,RBL Bank Ltd.,31.79,92.57%,7.36%,0.07%
+11285,2025,Dec,49,Equitas Small Finance Bank,29.61,90.25%,9.74%,0.01%
+11286,2025,Dec,50,Sarva Haryana Gramin Bank,27.78,91.17%,6.97%,1.87%

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 352" width="1000" height="352" role="img">
+<title>Monthly UPI technical decline rate in 2025</title>
+<desc>Peak in Aug at 0.543%, low in May at 0.232%.</desc>
+<rect width="1000" height="352" fill="#f3f7f6" rx="14"/>
+<g font-family="Arial, sans-serif" fill="#12323D">
+<text x="36" y="43" font-size="23" font-weight="bold">Technical decline rate by month</text>
+<text x="36" y="68" fill="#4a6269" font-size="15">NPCI monthly top 50 sending members  /  2025</text>
+<text x="962" text-anchor="end" y="44" fill="#006e66" font-size="22" font-weight="bold">0.399%</text>
+<text x="962" text-anchor="end" y="68" fill="#4a6269" font-size="15">Annual weighted rate</text>
+<line x1="82" x2="957" y1="290.0" y2="290.0" stroke="#cedbdb"/>
+<text x="70" y="295.0" font-size="14" fill="#4a6269" text-anchor="end">0.0%</text>
+<line x1="82" x2="957" y1="226.0" y2="226.0" stroke="#cedbdb"/>
+<text x="70" y="231.0" font-size="14" fill="#4a6269" text-anchor="end">0.2%</text>
+<line x1="82" x2="957" y1="162.0" y2="162.0" stroke="#cedbdb"/>
+<text x="70" y="167.0" font-size="14" fill="#4a6269" text-anchor="end">0.4%</text>
+<line x1="82" x2="957" y1="98.0" y2="98.0" stroke="#cedbdb"/>
+<text x="70" y="103.0" font-size="14" fill="#4a6269" text-anchor="end">0.6%</text>
+<polyline points="102,129.08 176,155.77 250,150.07 324,168.72 398,215.87 472,179.97 546,151.9 620,116.26 694,157.42 768,186.92 842,175.33 916,158.87" fill="none" stroke="#00756B" stroke-width="3.4" stroke-linejoin="round"/>
+<circle cx="102" cy="129.08" r="5" fill="#00756B"/>
+<text x="102" y="319" text-anchor="middle" fill="#4a6269" font-size="15">Jan</text>
+<circle cx="176" cy="155.77" r="5" fill="#00756B"/>
+<text x="176" y="319" text-anchor="middle" fill="#4a6269" font-size="15">Feb</text>
+<circle cx="250" cy="150.07" r="5" fill="#00756B"/>
+<text x="250" y="319" text-anchor="middle" fill="#4a6269" font-size="15">Mar</text>
+<circle cx="324" cy="168.72" r="5" fill="#00756B"/>
+<text x="324" y="319" text-anchor="middle" fill="#4a6269" font-size="15">Apr</text>
+<circle cx="398" cy="215.87" r="5" fill="#00756B"/>
+<text x="398" y="319" text-anchor="middle" fill="#4a6269" font-size="15">May</text>
+<text x="398" y="241.87" text-anchor="middle" fill="#00756B" font-size="16" font-weight="bold">0.232%</text>
+<circle cx="472" cy="179.97" r="5" fill="#00756B"/>
+<text x="472" y="319" text-anchor="middle" fill="#4a6269" font-size="15">Jun</text>
+<circle cx="546" cy="151.9" r="5" fill="#00756B"/>
+<text x="546" y="319" text-anchor="middle" fill="#4a6269" font-size="15">Jul</text>
+<circle cx="620" cy="116.26" r="5" fill="#ac4415"/>
+<text x="620" y="319" text-anchor="middle" fill="#4a6269" font-size="15">Aug</text>
+<text x="620" y="106.26" text-anchor="middle" fill="#ac4415" font-size="16" font-weight="bold">0.543%</text>
+<circle cx="694" cy="157.42" r="5" fill="#00756B"/>
+<text x="694" y="319" text-anchor="middle" fill="#4a6269" font-size="15">Sep</text>
+<circle cx="768" cy="186.92" r="5" fill="#00756B"/>
+<text x="768" y="319" text-anchor="middle" fill="#4a6269" font-size="15">Oct</text>
+<circle cx="842" cy="175.33" r="5" fill="#00756B"/>
+<text x="842" y="319" text-anchor="middle" fill="#4a6269" font-size="15">Nov</text>
+<circle cx="916" cy="158.87" r="5" fill="#00756B"/>
+<text x="916" y="319" text-anchor="middle" fill="#4a6269" font-size="15">Dec</text>
+</g></svg>

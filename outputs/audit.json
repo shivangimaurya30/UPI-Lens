@@ -1,0 +1,20 @@
+{
+  "observations": 600,
+  "months": 12,
+  "source_names": 60,
+  "members": 58,
+  "always_present": 44,
+  "nonzero_rounding_residuals": 149,
+  "max_residual_in_basis_points": 1.0,
+  "rows_with_100pct_approval": 12,
+  "serial_issues": {
+    "2025-09-01": {
+      "duplicated": [
+        30
+      ],
+      "missing": [
+        39
+      ]
+    }
+  }
+}

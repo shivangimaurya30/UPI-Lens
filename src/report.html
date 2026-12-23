@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UPI Lens | Payment reliability in India</title>
+<meta name="description" content="Explore 2025 UPI payment reliability across NPCI’s top 50 monthly sending members. Compare technical decline rates, volumes and changes by month.">
+<style>
+:root{--ink:#122f39;--muted:#536c73;--teal:#006e66;--green:#009889;--light:#e0f1ed;--wash:#f4f7f6;--line:#d7e3e1;--orange:#b44817;--sky:#386287}
+*{box-sizing:border-box}
+body{margin:0;background:var(--wash);color:var(--ink);font:14px/1.5 "Inter","Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(31px,3.3vw,47px);letter-spacing:-.055em;font-weight:700;line-height:1.16}h2{font-size:19px;line-height:1.28;letter-spacing:-.03em}h3{font-size:15px}
+small,.fine{font-size:12px;color:var(--muted)}a,.link{color:var(--teal);font-weight:600;text-underline-offset:3px}
+button,select,input{font:inherit;color:inherit}button,a,select,summary{cursor:pointer}button{background:transparent;border:0;padding:0}a:hover,.link:hover{text-decoration:underline}
+:focus-visible{outline:3px solid #ed985b;outline-offset:3px}
+.wrap{max-width:1264px;width:92%;margin:auto}.row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.between{justify-content:space-between}
+nav{background:#fff;border-bottom:1px solid var(--line)}nav .wrap{min-height:66px}
+.brand{font-weight:700;letter-spacing:-.02em;font-size:16px;gap:10px}.author{font-weight:400;color:var(--muted);font-size:13px;padding-left:15px;margin-left:4px;border-left:1px solid var(--line);letter-spacing:0}
+.btn,select,input{border:1px solid #cbdad8;border-radius:8px;background:#fff;padding:8px 13px;min-height:38px;font-size:13px;font-weight:500}
+.btn:hover,select:hover{border-color:var(--teal)}.btn:disabled{opacity:.4;cursor:default}
+.btn.dark{background:var(--ink);color:white;border-color:var(--ink);font-weight:600}.btn.dark:hover{background:var(--teal)}
+nav .link{font-size:13px;text-decoration:none}nav .link:hover{text-decoration:underline}
+main{padding:32px 0}.caps{color:var(--teal);font-size:11px;font-weight:700;letter-spacing:.135em;text-transform:uppercase}
+.head{align-items:flex-end;margin-bottom:19px}.head h1{margin-top:7px}
+.control{display:grid;gap:4px}.control>span{font-size:11px;font-weight:600;color:var(--muted)}
+select{padding-right:28px}#period{min-width:140px}
+.lead{border-left:3px solid var(--green);padding:2px 0 2px 14px;font-size:17px;color:#344f59;line-height:1.55;letter-spacing:-.012em;margin-bottom:23px}.lead strong{color:var(--teal)}
+.box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:23px 25px;min-width:0}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);padding:21px 0}
+.kpi{padding:0 25px}.kpi+.kpi{border-left:1px solid var(--line)}
+.kpi span{font-size:13px;color:var(--muted);font-weight:500}.kpi b{display:block;font-size:clamp(24px,2.5vw,34px);line-height:1.35;letter-spacing:-.045em;margin:3px 0}
+.kpi:last-child b{color:var(--teal)}
+.grid{display:grid;grid-template-columns:1.28fr 1fr;gap:18px;margin:18px 0}.grid>div{display:flex;flex-direction:column}
+.bhead{min-height:43px;align-items:flex-start}.bhead p,.subtitle{font-size:12px;color:var(--muted);margin-top:4px}
+.switch{display:inline-flex;border-radius:8px;background:#ecf1f1;padding:3px}.switch button{font-weight:600;font-size:12px;padding:5px 11px;color:var(--muted);border-radius:6px}
+.switch button[aria-pressed=true]{color:var(--teal);background:white;box-shadow:0 1px 4px #152f391c}
+#trend{position:relative;height:246px;margin:14px 0 5px;flex-grow:1;min-height:218px}
+#trend svg{display:block;width:100%;height:100%;overflow:visible}
+.trendnote{border-top:1px solid var(--line);padding-top:12px;margin-top:auto;color:var(--muted);font-size:12px;display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between}
+mark{color:var(--orange);font-weight:bold;background:none}#hint{position:absolute;pointer-events:none;z-index:5;background:var(--ink);color:white;border-radius:9px;padding:9px 13px;font-size:12px;box-shadow:0 5px 15px #153d4833}
+#ranks{margin:12px 0 9px;display:grid;gap:4px;flex:1}
+.rank{display:block;padding:5px 0;width:100%;text-align:left;font-size:13px}.rank .row{gap:6px;flex-wrap:nowrap;align-items:baseline}.rank .nm{flex:1}.rank:hover .nm{color:var(--teal);text-decoration:underline}
+.track{background:#ebf2f1;border-radius:3px;height:7px;display:block;margin:6px 0 2px}.track i{display:block;background:#74b4ac;height:100%;border-radius:3px}.rank:first-child i{background:var(--teal)}
+.rank small{min-width:48px;text-align:right;font-size:12px}
+.change{margin-bottom:18px}.changegrid{display:grid;grid-template-columns:1.25fr 1fr 1fr 1fr;margin:20px 0;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.ef{padding:16px 19px;border-right:1px solid var(--line)}.ef b{font-size:24px;display:block;letter-spacing:-.038em}.ef:first-child{background:var(--ink);color:white}.ef:first-child small{color:#e0eeea}.ef:last-child{border:0}.up{color:var(--orange)}.down{color:var(--teal)}
+#driver{color:#324f58}.tablebox{padding:0;overflow:hidden}.tablebox .bhead{padding:23px 25px 17px}.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;text-align:right;white-space:nowrap;font-size:13px}td,th{padding:12px 15px;border-bottom:1px solid #e7eded}
+th{font-weight:600;background:#edf3f2;font-size:12px;color:#39545d}th:first-child,td:first-child{text-align:left;padding-left:25px}td:last-child,th:last-child{padding-right:25px}
+tbody tr:hover{background:#f6faf9}td button{font-weight:600;text-align:left}.name:hover{text-decoration:underline;color:var(--teal)}
+.pg{padding:14px 25px}.pg .btn{font-size:12px;min-height:32px;padding:5px 11px}.pg .row{gap:7px}
+details{margin:18px 0;border-top:1px solid var(--line);padding:17px 0;color:#38545b;font-size:13px}
+summary{font-weight:700;color:var(--ink);font-size:15px}details p{max-width:950px;margin-top:11px}
+footer{display:flex;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding:15px 0;font-size:12px;color:var(--muted);justify-content:space-between}
+dialog{color:var(--ink);padding:25px;border:none;width:min(730px,94%);max-height:89vh;border-radius:16px;box-shadow:0 30px 90px #142e3c40}dialog::backdrop{background:#142e3c88}dialog h2{max-width:80%}dialog p{margin:10px 0 18px;color:var(--muted)}dialog td,dialog th{padding:9px}dialog td:first-child,dialog th:first-child{padding-left:10px}
+@media(max-width:1020px){.grid{grid-template-columns:1fr 1fr}.box{padding:18px}.tablebox{padding:0}.kpis{padding:15px 0}.kpi{padding:0 16px}.kpi span{font-size:12px}.kpi small{font-size:11px}.ef{padding:12px}.ef b{font-size:21px}}
+@media(max-width:850px){.grid{grid-template-columns:1fr}.author{display:none}.lead{font-size:15px}.kpis,.changegrid{grid-template-columns:repeat(2,minmax(0,1fr))}.kpi:nth-child(3){border-left:0}.kpis{row-gap:20px}.ef:nth-child(3),.ef:nth-child(4){border-top:1px solid var(--line)}.ef:nth-child(2){border:0}.head{align-items:flex-start}.wrap{width:93%}main{padding:22px 0}}
+@media(max-width:540px){.brand{font-size:14px;gap:6px}.brand svg{width:23px}nav .link{display:none}.row{gap:9px}.wrap{width:92%}.btn.dark{font-size:12px;padding:6px 10px}#period{min-width:0}select{padding:7px 8px;font-size:12px}.head .row{width:100%}.control{flex:1}.head{margin-bottom:15px}.kpi{padding:0 12px}.kpi b{font-size:23px}.kpi small{font-size:10px}.kpi span{font-size:11px}.kpis{row-gap:16px}.grid{gap:13px;margin:13px 0}.box:not(.kpis,.tablebox){padding:16px}h2{font-size:17px}.ef{padding:11px}.ef small{font-size:11px}.ef{font-size:12px}.changegrid{margin:15px 0}.rank{font-size:12px}.tablebox .bhead,.pg{padding:15px}.fine{font-size:11px}#query{width:100%}#trend{height:208px}.change .bhead{align-items:center}.change{margin-bottom:13px}.switch button{padding:5px 8px}.scroll td:first-child,.scroll th:first-child{padding-left:14px}.tablebox td:first-child{white-space:normal;min-width:156px}dialog{padding:16px}}
+@media print{nav .row:last-child,.head .row,.switch,button.btn,#query,.pg{display:none}body{background:#fff}.wrap{width:100%}.grid{grid-template-columns:1.2fr 1fr}.box{break-inside:avoid}*{print-color-adjust:exact}.tablebox{overflow:visible}.scroll{overflow:visible}td,th{padding:6px;font-size:10px}.rank .nm{white-space:normal}#trend svg{max-width:100%}}
+</style>
+</head>
+<body>
+<nav><div class="wrap row between">
+<div class="row brand"><svg width="29" height="29" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#006e66"/><path d="M7 22V12h4v10zm7 0V6h4v16zm7 0V15h4v7z" fill="white"/><path d="M21 7h4v5h-4z" fill="#fec482"/></svg>UPI Lens<span class="author">Shwetansh Kumar</span></div>
+<div class="row"><a class="link" id="how" href="#methods">Methodology</a><button class="row btn dark" id="export"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 2v11m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>Export CSV</button></div>
+</div></nav>
+<main class="wrap">
+<div class="row between head">
+<div><div class="caps">India &nbsp;/&nbsp; NPCI remitter data &nbsp;/&nbsp; 2025</div><h1>UPI payment reliability</h1></div>
+<div class="row"><label class="control"><span>Period</span><select id="period"><option value="0">Full year</option><option value="1">Q1 · Jan – Mar</option><option value="2">Q2 · Apr – Jun</option><option value="3">Q3 · Jul – Sep</option><option value="4">Q4 · Oct – Dec</option></select></label>
+<label class="control"><span>Coverage</span><select id="coverage"><option value="all">Monthly top 50</option><option value="fixed">In all 12 months</option></select></label></div></div>
+<p id="lead" class="lead" aria-live="polite"></p>
+<div class="box kpis" id="kpis"></div>
+<div class="grid">
+<div class="box">
+<div class="row between bhead"><div><h2>Technical declines</h2><p id="trendunit"></p></div>
+<div class="switch" aria-label="Trend measure"><button id="rate" aria-pressed="true">Rate</button><button id="count" aria-pressed="false">Count</button></div></div>
+<div id="trend"></div><div class="trendnote" id="peak"></div>
+</div>
+<div class="box">
+<div class="row between bhead"><div><h2>Top five members</h2><p>Estimated technical declines and share of total</p></div></div>
+<div id="ranks"></div><div class="trendnote"><span>Choose a name for its monthly results.</span><a class="link" href="#explorer" id="viewAll">See all</a></div>
+</div>
+</div>
+<section class="box change">
+<div class="bhead row between"><div><h2>What changed between months?</h2><p>Change in estimated technical declines, in millions</p></div>
+<select id="pair" aria-label="Months to compare"></select></div>
+<div class="changegrid" id="effects"></div><p id="driver" aria-live="polite"></p>
+</section>
+<section class="box tablebox" id="explorer">
+<div class="bhead row between"><div><h2>Member comparison</h2><p id="caption"></p></div>
+<input id="query" type="search" placeholder="Search members" aria-label="Search members"></div>
+<div class="scroll"><table aria-label="UPI sending members"><thead><tr id="columns"></tr></thead><tbody id="body"></tbody></table></div>
+<div class="row between pg"><span class="fine" id="showing"></span><div class="row"><button class="btn" id="previous">Previous</button><button class="btn" id="next">Next</button></div></div>
+</section>
+<details id="methods"><summary>Sources and methodology</summary>
+<p><b>Scope.</b> NPCI reports the 50 leading UPI sending members by month. The 600 observations cover 58 distinct member labels after standardising names. Some are card products or other providers. The fixed group comprises the 44 present all year. Absence from a table does not imply zero activity.</p>
+<p><b>Definitions.</b> A technical decline may reflect a system or network issue. Business declines include invalid PINs and transaction limits. The figures describe attempts. One payment can be retried, and the data cannot identify the party responsible for a decline.</p>
+<p><b>Calculations.</b> Estimated counts equal each member’s reported volume multiplied by its published rate. Group rates divide summed estimates by summed attempts. Rates are rounded independently and can total slightly above or below 100%. Members are ranked by estimated technical decline count. Bar lengths are relative to the largest count. Shares use all members within the selected coverage and period.</p>
+<p><b>Month comparison.</b> For members present in both months, volume effects use the previous rate and rate effects use the current volume. The membership effect adds new entrants and subtracts exits. Rounding can cause displayed components to differ from the total by 0.01M. The first month of a quarter can be compared with the preceding month.</p>
+<p><b>Data checks.</b> September’s two entries numbered 30 belong to different members. Both were retained. Matching uses the standardised member and month. The search box filters the table and CSV export only. The export includes all matching rows.</p>
+<p><a href="https://www.npci.org.in/product/ecosystem-statistics/upi" target="_blank" rel="noopener">NPCI UPI Ecosystem Statistics</a> · Top 50 Member Performance, remitter, January–December 2025. Raw responses via <a href="https://github.com/Anubhavkumarkanth/upi-pulse/tree/f6b25962687b00fa92f29d44ce3fea0b96afa84a/data/raw/npci" target="_blank" rel="noopener">Anubhavkumarkanth’s public archive</a>.</p>
+</details>
+<footer><span>UPI Lens &nbsp; / &nbsp; Shwetansh Kumar</span><span>NPCI &nbsp; · &nbsp; Jan–Dec 2025 &nbsp; · &nbsp; M = million, B = billion</span></footer>
+<dialog id="detail" aria-labelledby="dname"><div class="row between"><h2 id="dname"></h2><button class="btn" id="close">Close</button></div><p id="dsum"></p><div class="scroll"><table><thead><tr><th>Month</th><th>Attempts (M)</th><th>Approved</th><th>Business</th><th>Technical</th><th>Est. TD (M)</th></tr></thead><tbody id="drows"></tbody></table></div></dialog>
+<noscript>Enable JavaScript to view this dashboard. The project also includes a PDF and Excel report.</noscript>
+</main>
+<script id="data" type="application/json">__UPI_DATA__</script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const raw = JSON.parse($("data").textContent);
+const monthNames = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ");
+const source = raw.rows.map(([date,name,v,a,b,r])=>({
+    month:Number(date.slice(5,7))-1, name,v,approved:v*a,business:v*b,technical:v*r,rate:r
+}));
+const coverage = new Map();
+for(const x of source) coverage.set(x.name,1+(coverage.get(x.name)||0));
+const sum = (rows,field)=>rows.reduce((acc,row)=>acc+row[field],0);
+const f = (x,d=2)=>x.toLocaleString("en-US",{minimumFractionDigits:d,maximumFractionDigits:d});
+const pct = (x,d=2)=>f(x*100,d)+"%";
+const number = v => v>=1000?f(v/1000)+"B":v>0&&v<0.01?"<0.01M":f(v)+"M";
+const signed = v => (v<-.000001?"−":v>.000001?"+":"")+f(Math.abs(v),2)+"M";
+const safe = s => String(s).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
+function total(rows){
+    const v=sum(rows,"v"),technical=sum(rows,"technical"),approved=sum(rows,"approved"),business=sum(rows,"business");
+    return {v,approved,technical,business,rate:technical/v,a:approved/v,b:business/v};
+}
+const fields = [
+    ["name","Member"], ["months","Months"],["v","Attempts (M)"],["a","Approved"],
+    ["b","Business rate"],["rate","Technical rate"],["technical","Est. TD (M)"],["share","TD share"]
+];
+let current, summary, members, months, base, grouped, visible, page=0, sort="technical", asc=false, mode="rate";
+function refresh(){
+    const q=Number($("period").value);
+    months=monthNames.map((_,i)=>i).filter(i=>q===0||Math.floor(i/3)===q-1);
+    base=source.filter(x=>$("coverage").value==="all"||coverage.get(x.name)===12);
+    current=base.filter(x=>months.includes(x.month));
+    grouped=months.map(month=>({month,...total(current.filter(x=>x.month===month))}));
+    summary=total(current);
+    members=[...new Set(current.map(x=>x.name))].map(name=>{
+        const rows=current.filter(x=>x.name===name), t=total(rows);
+        return {name,months:rows.length,...t,share:t.technical/summary.technical};
+    }).sort((a,b)=>b.technical-a.technical||a.name.localeCompare(b.name));
+    let top=members.slice(0,3);
+    $("lead").innerHTML=`Three members accounted for <strong>${pct(sum(top,"technical")/summary.technical,1)} of estimated technical declines</strong> on <strong>${pct(sum(top,"v")/summary.v,1)} of attempts</strong>.`;
+    $("kpis").innerHTML=[
+        ["Payment attempts",number(summary.v),members.length+" members in "+months.length+" months"],
+        ["Approval rate",pct(summary.a),"Est. "+number(summary.approved)+" approved"],
+        ["Business decline rate",pct(summary.b),"Est. "+number(summary.business)+" declined"],
+        ["Technical decline rate",pct(summary.rate,3),"Est. "+number(summary.technical)+" declined"]
+    ].map(([label,n,note])=>`<div class="kpi"><span>${label}</span><b>${n}</b><small>${note}</small></div>`).join("");
+    $("ranks").innerHTML=members.slice(0,5).map((x,i)=>`<button class="rank" data-member="${i}"><span class="row"><span class="nm">${safe(x.name)}</span><b>${f(x.technical,1)}M</b><small>${pct(x.share,1)}</small></span><span class="track"><i style="width:${100*x.technical/members[0].technical}%"></i></span></button>`).join("");
+    $("viewAll").textContent="All "+members.length+" members ↓";
+    const eligible=months.filter(i=>i>0);
+    const priorChoice=Number($("pair").value);
+    $("pair").innerHTML=eligible.map(m=>`<option value="${m}">${monthNames[m-1]} to ${monthNames[m]} 2025</option>`).join("");
+    const diff=i=>total(base.filter(x=>x.month===i)).technical-total(base.filter(x=>x.month===i-1)).technical;
+    $("pair").value=eligible.includes(priorChoice)?priorChoice:eligible.reduce((a,b)=>diff(b)>diff(a)?b:a);
+    $("caption").textContent="TD = technical declines. Select a member to inspect its monthly rates.";
+    drawTrend(); drawChange(); page=0; drawTable();
+}
+function drawTrend(){
+    const el=$("trend"),rate=mode==="rate", w=Math.max(el.clientWidth,200),h=el.clientHeight;
+    const left=46,right=16,top=15,bottom=31;
+    const x=i=>left+i*(w-left-right)/(grouped.length-1);
+    const values=grouped.map(row=>rate?row.rate*100:row.technical);
+    const fmt=v=>rate?f(v,3)+"%":f(v,2)+"M";
+    const highest=Math.max(...values),lowest=Math.min(...values);
+    const step=rate?Math.ceil(highest*100/4/5)*.05:Math.ceil(highest/4/5)*5;
+    const y=v=>h-bottom-v/(4*step)*(h-bottom-top);
+    const points=values.map((v,i)=>x(i)+","+y(v)).join(" ");
+    $("trendunit").textContent=rate?"Volume-weighted share of attempts":"Estimated monthly count in millions";
+    $("rate").setAttribute("aria-pressed",rate);$("count").setAttribute("aria-pressed",!rate);
+    let svg=`<svg viewBox="0 0 ${w} ${h}" aria-label="Monthly technical decline ${mode}" role="group" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="shade" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#009889" stop-opacity=".21"/><stop offset="1" stop-color="#009889" stop-opacity=".015"/></linearGradient></defs>`;
+    for(let tick=0;tick<=4;tick++){
+        let v=tick*step;
+        svg+=`<path d="M${left} ${y(v)} H${w-right}" stroke="#dfe9e7" stroke-dasharray="${tick?"3 3":"none"}"/><text x="${left-8}" y="${y(v)+4}" text-anchor="end" font-size="11" fill="#536c73">${rate?f(v,2)+"%":f(v,0)+"M"}</text>`;
+    }
+    svg+=`<polygon points="${left},${y(0)} ${points} ${w-right},${y(0)}" fill="url(#shade)"/><polyline points="${points}" fill="none" stroke="#00796f" stroke-width="2.7" stroke-linejoin="round"/>`;
+    values.forEach((v,i)=>{
+        const name=monthNames[months[i]], color=v===highest?"#be4e18":"#00796f";
+        svg+=`<g data-i="${i}" tabindex="0" role="img" aria-label="${name} ${fmt(v)}"><circle cx="${x(i)}" cy="${y(v)}" r="${v===highest?5.5:4}" fill="${v===highest?color:"#fff"}" stroke="${color}" stroke-width="2.1"/><circle cx="${x(i)}" cy="${y(v)}" r="12" fill="transparent"/>`;
+        if(w>440||values.length<=4||i%2===0) svg+=`<text x="${x(i)}" y="${h-8}" text-anchor="middle" font-size="11" fill="#536c73">${name}</text>`;
+        svg+="</g>";
+    });
+    el.innerHTML=svg+'</svg><div id="hint" hidden></div>';
+    $("peak").innerHTML=`<span>Highest &nbsp;<mark>${monthNames[months[values.indexOf(highest)]]} · ${fmt(highest)}</mark></span><span>Lowest &nbsp;<b>${monthNames[months[values.indexOf(lowest)]]} · ${fmt(lowest)}</b></span>`;
+    el.querySelectorAll("[data-i]").forEach(mark=>{
+        const i=+mark.dataset.i,tip=$("hint"),r=grouped[i];
+        const show=()=>{
+            tip.innerHTML=`<b>${monthNames[r.month]} 2025</b><br>${pct(r.rate,3)} of attempts<br>${number(r.technical)} estimated`;
+            tip.hidden=false;tip.style.left=Math.max(0,Math.min(w-tip.offsetWidth,x(i)-62))+"px";
+            tip.style.top=(y(values[i])>92?y(values[i])-90:y(values[i])+12)+"px";
+        };
+        mark.onmouseenter=mark.onfocus=mark.onclick=show;
+        mark.onmouseleave=mark.onblur=()=>tip.hidden=true;
+    });
+}
+function drawChange(){
+    const m=Number($("pair").value), a=base.filter(r=>r.month===m-1), b=base.filter(r=>r.month===m);
+    const before=new Map(a.map(r=>[r.name,r])), after=new Map(b.map(r=>[r.name,r]));
+    let changes=[],v=0,r=0,e=0,n=0;
+    for (let name of new Set([...before.keys(),...after.keys()])){
+        let x=before.get(name), y=after.get(name);
+        let delta=(y?.technical||0)-(x?.technical||0);
+        if(x&&y){v+=(y.v-x.v)*x.rate; r+=y.v*(y.rate-x.rate);n++}else e+=delta;
+        changes.push({name,delta,x,y});
+    }
+    if($("coverage").value==="all"){
+        const bridge=raw.bridge[m-1];
+        v=bridge.volume_effect_m;r=bridge.rate_effect_m;e=bridge.membership_effect_m;
+    }
+    const net=total(b).technical-total(a).technical;
+    const list=[["Net change",net,monthNames[m-1]+" to "+monthNames[m]],["Volume effect",v,"At previous rates"],["Rate effect",r,"At current volumes"],["Membership effect",e,"Entries minus exits"]];
+    $("effects").innerHTML=list.map(([label,value,note],i)=>`<div class="ef">${label}<b class="${!i||!value?"":value>0?"up":"down"}">${signed(value)}</b><small>${note}</small></div>`).join("");
+    changes.sort((x,y)=>y.delta-x.delta);
+    const lead=net>=0?changes[0]:changes.at(-1);
+    const note=lead.x&&lead.y?`Its technical decline rate moved from <b>${pct(lead.x.rate)}</b> to <b>${pct(lead.y.rate)}</b>.`:`It ${lead.y?"entered":"left"} the sample.`
+    $("driver").innerHTML=`<b>${safe(lead.name)}</b> recorded the largest ${net>=0?"increase":"decrease"} (${signed(lead.delta)}). ${note} <span class="fine">${n} members appeared in both months.</span>`;
+}
+function drawTable(){
+    const search=$("query").value.trim().toLowerCase();
+    visible=members.filter(x=>x.name.toLowerCase().includes(search)).sort((a,b)=>
+        (asc?1:-1)*(sort==="name"?a.name.localeCompare(b.name):a[sort]-b[sort])||a.name.localeCompare(b.name));
+    $("columns").innerHTML=fields.map(([key,label])=>`<th aria-sort="${sort===key?asc?"ascending":"descending":"none"}"><button data-key="${key}">${label}${sort===key?asc?" ↑":" ↓":""}</button></th>`).join("");
+    const start=page*8, last=Math.min(start+8,visible.length);
+    $("body").innerHTML=visible.slice(start,last).map(x=>`<tr><td><button class="name" data-member="${members.indexOf(x)}">${safe(x.name)}</button></td><td>${x.months}</td><td>${f(x.v)}</td><td>${pct(x.a)}</td><td>${pct(x.b)}</td><td>${pct(x.rate,3)}</td><td><b>${f(x.technical)}</b></td><td>${pct(x.share,2)}</td></tr>`).join("")||'<tr><td colspan="8">No matches. Clear the search to show all members.</td></tr>';
+    $("showing").textContent=visible.length?`${start+1}–${last} of ${visible.length} members`:"0 members";
+    $("previous").disabled=page===0;$("next").disabled=last>=visible.length;$("export").disabled=!visible.length;
+}
+function details(i){
+    const row=members[i], rows=current.filter(x=>x.name===row.name);
+    $("dname").textContent=row.name;
+    $("dsum").textContent=`Estimated technical declines totalled ${number(row.technical)} across ${row.months} of ${months.length} months. The weighted rate was ${pct(row.rate,3)}, compared with ${pct(summary.rate,3)} across the selected sample.`;
+    $("drows").innerHTML=months.map(m=>{
+        const x=rows.find(x=>x.month===m);
+        return "<tr><td>"+monthNames[m]+"</td>"+(x?`<td>${f(x.v)}</td><td>${pct(x.approved/x.v)}</td><td>${pct(x.business/x.v)}</td><td>${pct(x.rate)}</td><td>${f(x.technical,3)}</td>`:'<td colspan="5">Outside the monthly top 50</td>')+"</tr>";
+    }).join("");
+    $("detail").showModal();
+}
+$("export").onclick=()=>{
+    const quote=s=>'"'+String(s).replaceAll('"','""')+'"';
+    const records=[["member","start_month","end_month","coverage","observed_months","attempts_m","approval_rate","business_rate","technical_rate","est_technical_m","technical_share"],
+        ...visible.map(x=>[x.name,"2025-"+String(months[0]+1).padStart(2,"0"),"2025-"+String(months.at(-1)+1).padStart(2,"0"),$("coverage").value,x.months,x.v.toFixed(2),...[x.a,x.b,x.rate,x.technical,x.share].map(y=>y.toFixed(9))])];
+    const url=URL.createObjectURL(new Blob([records.map(r=>r.map(quote).join(",")).join("\r\n")],{type:"text/csv;charset=utf-8"}));
+    const link=document.createElement("a");link.href=url;link.download="UPI-2025-"+(+$("period").value?"Q"+$("period").value:"year")+"-"+$("coverage").value+".csv";link.click();setTimeout(()=>URL.revokeObjectURL(url),2000);
+};
+document.addEventListener("click",e=>{
+    const m=e.target.closest("[data-member]"), col=e.target.closest("[data-key]");
+    if(m)details(Number(m.dataset.member));
+    if(col){let key=col.dataset.key;asc=key===sort?!asc:key==="name";sort=key;page=0;drawTable()}
+});
+$("close").onclick=()=>$("detail").close();
+$("how").onclick=()=>$("methods").open=true;
+$("viewAll").onclick=()=>{$("query").value="";page=0;drawTable()};
+$("rate").onclick=$("count").onclick=e=>{mode=e.target.id==="count"?"technical":"rate";drawTrend()};
+$("pair").onchange=drawChange;
+$("query").oninput=()=>{page=0;drawTable()};
+$("next").onclick=()=>{page++;drawTable()};$("previous").onclick=()=>{page--;drawTable()};
+$("period").onchange=$("coverage").onchange=refresh;
+refresh();
+new ResizeObserver(drawTrend).observe($("trend"));
+</script>
+</body>
+</html>
