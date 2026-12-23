@@ -1,6 +1,6 @@
 # UPI Lens
 
-**Payment reliability in India** · 2025 case study by Shwetansh Kumar
+**Payment reliability in India** · 2025 case study 
 
 Which banks should a payments team investigate first? UPI Lens compares technical declines across India’s Unified Payments Interface using **Python, pandas, SQL and Excel**.
 
